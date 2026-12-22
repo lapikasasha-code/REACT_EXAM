@@ -1,0 +1,9 @@
+.cart {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.cart__total {
+  font-size: 18px;
+  font-weight: bold;
+}

@@ -1,0 +1,36 @@
+.cart-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.cart-item__name {
+  flex: 1;
+  min-width: 120px;
+  overflow-wrap: anywhere;
+}
+
+.cart-item__quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-item__quantity .btn {
+  padding: 6px 12px;
+}
+
+.cart-item__quantity .btn:disabled {
+  background: #94a3b8;
+  cursor: default;
+}
+
+.cart-item__price {
+  min-width: 110px;
+  text-align: right;
+}

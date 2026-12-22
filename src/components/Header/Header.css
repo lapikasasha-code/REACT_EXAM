@@ -1,0 +1,37 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  background: #1e293b;
+}
+
+.header__title {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.header__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.header__links a,
+.header__links button {
+  border: none;
+  background: none;
+  color: #cbd5e1;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header__links a.active,
+.header__links a:hover,
+.header__links button:hover {
+  color: #fff;
+}
